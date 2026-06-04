@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e85d75"/>
+      <stop offset="100%" stop-color="#ff8a65"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Background with gradient and rounded corners -->
+  <rect width="256" height="256" rx="60" fill="url(#bg)"/>
+  
+  <!-- Heart Icon (centered) -->
+  <path fill="#ffffff" filter="url(#shadow)" d="M128,212.8C126.3,212.8 124.6,212.2 123.3,211C54.4,148.6 32,128.4 32,96C32,60.7 60.7,32 96,32C110.1,32 123.7,36.7 134.4,45C142.9,37.6 154,32 166.4,32C198.8,32 224,57.2 224,89.6C224,124.3 201.6,144.5 132.7,211C131.4,212.2 129.7,212.8 128,212.8Z"/>
+</svg>
